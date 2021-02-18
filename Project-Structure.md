@@ -1,6 +1,6 @@
 Here is the basic layout of the project:
 ```
-├── Dockerfile 			// Contains information for Docker builds
+├── Dockerfile 			// Build script for Docker
 ├── README.md
 ├── app.js 			// Main logic for the Node server
 ├── bin 			// Executable for the server
@@ -27,3 +27,9 @@ Here is the basic layout of the project:
 └── views 			// EJS views
     └── ...
 ```
+
+The main logic of the server application is found in app.js. Server routing is defined in `routes/`. The routing logic of `localhost:3000/users` for example is found in `routes/users.js`. Much of the structure is standard Express boilerplate generated with [express-generator](https://www.npmjs.com/package/express-generator). 
+
+Python scripts, including unit tests, are located in `python/`. Sample Python input files are located in `test_files/`.
+
+NodeJS tests are executed via [Mocha](https://mochajs.org/) and are located in `test/`.
