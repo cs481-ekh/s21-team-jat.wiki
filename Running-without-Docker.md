@@ -1,5 +1,5 @@
 ## Building
-Ensure Node.js is installed and up to date. Clone the repository:
+Ensure Node.js and PIP are installed and up to date. Clone the repository:
 ```
 git clone https://github.com/cs481-ekh/s21-team-jat.git
 ```
