@@ -45,5 +45,5 @@ If you're using Windows, you may need to test manually:
 npx run nyc mocha
 
 # Python tests
-python3 python/test_read_data_unittest.py
+python python/test_read_data_unittest.py
 ```
