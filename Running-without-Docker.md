@@ -14,8 +14,16 @@ To build for development:
 npm run build
 ```
 
+If you're using Windows, you may need to build manually:
+```
+npm install
+
+# if pandas is not installed
+pip install pandas
+```
+
 ## Running
-Run with verbose logging:
+Run with verbose logging and automatic server reloading on changes:
 ```
 npm run dev
 ```
@@ -29,4 +37,13 @@ npm start
 To test the application, build for development and then run:
 ```
 npm test
+```
+
+If you're using Windows, you may need to test manually:
+```
+# Mocha tests and coverage
+npx run nyc mocha
+
+# Python tests
+python3 python/test_read_data_unittest.py
 ```
